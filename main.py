@@ -1,0 +1,8 @@
+print("Python coding is the best")
+print(0x9)
+userName = str(input("What is your name?"))
+print(f"Wow! It is so nice to meet you {userName}")
+userNum = int(input("What is your favourite number?"))
+print(7/userNum)
+userAns = int(input("What is a number between 1 and 10?"))
+print(f"Your number, times 9 is {userAns * 9}")
